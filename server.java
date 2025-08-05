@@ -6,7 +6,7 @@ public class server {
     public static void main(String[] args){
       try {
         // create server
-          ServerSocket serverSocket = new ServerSocket(1234);
+          ServerSocket serverSocket = new ServerSocket(1000);
             System.out.println("server is running url: " + "http://localhost:1000");
             // connect client
             Socket socket = serverSocket.accept();
